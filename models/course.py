@@ -18,4 +18,12 @@ class Course:
             self.students.remove(student)
 
     def __len__(self):
-        pass
+        return len(self.students)
+    
+    def __str__(self):
+        return (
+            f"Course ID: {self.CourseID}\n"
+            f"Title: {self.title}\n"
+            f"Teacher: {self.teacher.name} {self.teacher.surname}\n"
+            f"Number of students: {len(self)}"
+        )
