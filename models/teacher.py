@@ -15,9 +15,18 @@ class Teacher(Person):
     def salary(self):
         return self.__salary
 
-    @salary.getter
+    @salary.setter
     def salary(self, newSalary):
         if 0 <= newSalary:
             self.__salary = newSalary
         else:
             print("Salary cannot be negative")
+
+
+    def __str__(self):
+        return f"ID: {self.teacherID}{super().__str__()}\nSalary: {self.__salary}"
+
+
+    @classmethod
+    def getTeacherCount(cls):
+        return cls.teacherCount
