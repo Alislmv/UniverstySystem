@@ -6,7 +6,7 @@ from dataclasses import dataclass
 @dataclass
 class Enrollment:
     student: Student
-    courase: Course
+    course: Course
 
 
     def getInfo(self):
